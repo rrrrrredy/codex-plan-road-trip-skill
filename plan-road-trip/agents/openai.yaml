@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨省自驾旅行攻略"
+  short_description: "从需求澄清到路线、PDF与交互网站的可执行自驾规划"
+  default_prompt: "Use $plan-road-trip to plan a safe, evidence-backed multi-day road trip and produce reviewable deliverables."
