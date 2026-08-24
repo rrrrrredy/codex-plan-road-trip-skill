@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨城自驾旅行规划"
+  short_description: "从需求澄清到逐日路线、纯电补能、携宠安排、安全改线与交付验收"
+  default_prompt: "使用 $plan-road-trip 规划一段安全、可逐日执行并有证据与备用路线的自驾旅行。"
