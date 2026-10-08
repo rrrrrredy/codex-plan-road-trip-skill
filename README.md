@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README.en.md)
 
-一个用于复杂跨城自驾规划的 Codex Skill。它覆盖需求澄清、路线比较、证据整理、逐日行程、纯电补能、携宠限制、安全改线、Markdown/PDF、公开脱敏副本和交互网站验收。
+一个用于复杂跨城自驾规划的通用 AI Agent Skill。它覆盖需求澄清、路线比较、证据整理、逐日行程、纯电补能、携宠限制、安全改线、Markdown/PDF、公开脱敏副本和交互网站验收。
 
 仓库同时提供中文与英文版本，两者能力和测试规则一致。安装时选择一种语言即可。
 
@@ -26,22 +26,20 @@
 
 ## 安装
 
-推荐在 Codex 中调用 `$skill-installer`：
+1. 从 [Releases](https://github.com/rrrrrredy/plan-road-trip-skill/releases) 下载中文 ZIP，或从仓库复制 `zh/plan-road-trip/` 目录。
+2. 保留完整的 `plan-road-trip/` 文件夹，按所用 AI 客户端的说明导入，或放到该客户端的用户级或项目级 Skills 目录。
+3. 按客户端要求刷新或重新加载技能。安装路径、自动发现方式和调用语法以客户端文档为准。
 
-```text
-使用 $skill-installer 安装 https://github.com/rrrrrredy/codex-plan-road-trip-skill 中 zh/plan-road-trip 目录的 Skill。
-```
+技能使用 [Agent Skills 开放格式](https://agentskills.io/specification)。核心入口是 `SKILL.md`，`references/` 提供按需读取的说明，`scripts/` 提供本地校验；`agents/openai.yaml` 只是可选界面元数据，不参与规划或校验，不识别它的客户端可以忽略。
 
-也可以从 [Releases](https://github.com/rrrrrredy/codex-plan-road-trip-skill/releases) 下载中文 ZIP，解压后把 `plan-road-trip` 文件夹复制到 `$HOME/.agents/skills/`。只希望当前仓库使用时，可复制到 `$REPO_ROOT/.agents/skills/`。Codex 通常会自动发现新 Skill；若没有出现，再重新启动 Codex。
-
-目录位置与加载规则见 [OpenAI 官方 Skill 文档](https://developers.openai.com/codex/skills)。
+完整流程需要客户端能够读取配套文件、联网核验当前信息，并运行 Python 3.10+ 校验脚本；PDF 或网站交付还需要相应的生成和查看工具。实际可用能力取决于客户端和已配置的工具，格式兼容不代表已经完成各客户端的实测。
 
 ZIP 只包含 Skill 所需的 8 个文件，不含 Cookie、Token、原始社交平台数据或示例中的私人行程。
 
 ## 使用
 
 ```text
-使用 $plan-road-trip 帮我规划一段跨省纯电自驾。先收集和澄清需求，路线确认前不要生成终稿。
+请按照 plan-road-trip 技能帮我规划一段跨省纯电自驾。先收集和澄清需求，路线确认前不要生成终稿。
 ```
 
 Skill 会先识别硬约束和缺失信息，再比较真实可执行的路线。遇到互相冲突的要求时，它会指出冲突并让使用者选择，不会直接拼出一份看似完整的行程。

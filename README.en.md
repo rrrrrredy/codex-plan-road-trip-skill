@@ -2,7 +2,7 @@
 
 [中文](README.md) | [English](README.en.md)
 
-A Codex Skill for complex multi-city self-drive planning. It covers requirements intake, route comparison, evidence tracking, executable daily itineraries, EV charging, pet constraints, safety reroutes, Markdown/PDF delivery, privacy-safe public copies, and interactive website QA.
+A general-purpose AI Agent Skill for complex multi-city self-drive planning. It covers requirements intake, route comparison, evidence tracking, executable daily itineraries, EV charging, pet constraints, safety reroutes, Markdown/PDF delivery, privacy-safe public copies, and interactive website QA.
 
 The repository provides Chinese and English editions with the same workflow and deterministic tests. Install one language edition at a time.
 
@@ -26,22 +26,20 @@ Both ZIP files extract to a top-level `plan-road-trip/` folder and use the Skill
 
 ## Install
 
-The recommended path is to invoke `$skill-installer` in Codex:
+1. Download the English ZIP from [Releases](https://github.com/rrrrrredy/plan-road-trip-skill/releases), or copy the `plan-road-trip/` directory from the repository.
+2. Keep the complete `plan-road-trip/` folder and import it through your AI client's skill installer, or place it in the client's documented user or project Skills directory.
+3. Refresh or reload skills as required by the client. Installation paths, automatic discovery, and invocation syntax depend on the client.
 
-```text
-Use $skill-installer to install the Skill at plan-road-trip from https://github.com/rrrrrredy/codex-plan-road-trip-skill.
-```
+The skill uses the [open Agent Skills format](https://agentskills.io/specification). `SKILL.md` is the entry point, `references/` contains on-demand guidance, and `scripts/` provides local validation. `agents/openai.yaml` is optional UI metadata; it is not used by the planning workflow or validation scripts and can be ignored by clients that do not recognize it.
 
-You can also download the English ZIP from [Releases](https://github.com/rrrrrredy/codex-plan-road-trip-skill/releases), extract it, and copy the `plan-road-trip` folder to `$HOME/.agents/skills/`. For repository-only use, copy it to `$REPO_ROOT/.agents/skills/`. Codex usually discovers new Skills automatically; restart Codex only if the Skill does not appear.
-
-See the [official OpenAI Skills documentation](https://developers.openai.com/codex/skills) for discovery and installation paths.
+The full workflow requires access to the bundled files, web access to verify current facts, and Python 3.10+ to run the audit scripts. PDF or website delivery also requires suitable generation and viewing tools. Available capabilities depend on the client and its configured tools; format compatibility does not mean every client has been tested.
 
 Each ZIP contains exactly eight Skill files. It contains no cookies, tokens, raw social-platform data, or private itinerary examples.
 
 ## Use
 
 ```text
-Use $plan-road-trip to plan a multi-state EV road trip. Collect and clarify requirements first, and do not draft the final itinerary until the route is approved.
+Follow the plan-road-trip skill to plan a multi-state EV road trip. Collect and clarify requirements first, and do not draft the final itinerary until the route is approved.
 ```
 
 The Skill identifies hard constraints and missing facts before comparing executable routes. If requirements conflict, it explains the conflict and asks the traveler to choose which constraint to keep.
