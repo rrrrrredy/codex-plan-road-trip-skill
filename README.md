@@ -19,8 +19,8 @@
 
 | 版本 | 仓库目录 | Release 文件 |
 |---|---|---|
-| 中文 | `zh/plan-road-trip/` | `plan-road-trip-zh-v1.1.0.zip` |
-| English | `plan-road-trip/` | `plan-road-trip-en-v1.1.0.zip` |
+| 中文 | `zh/plan-road-trip/` | `plan-road-trip-zh-v1.1.1.zip` |
+| English | `plan-road-trip/` | `plan-road-trip-en-v1.1.1.zip` |
 
 两个 ZIP 解压后的顶层目录都叫 `plan-road-trip/`，Skill ID 均为 `plan-road-trip`。不要同时安装两个语言版本。
 
@@ -76,6 +76,8 @@ python zh/plan-road-trip/scripts/audit_plan.py --plan plan.md --config audit-con
 ```
 
 审计脚本只验证标题、日期段结构、住宿餐饮数量、连续驾驶标记、隐私词和过程语言等确定性规则。道路方向、实时充电、里程算术、日照、法规与宠物政策仍需单独核验。
+
+另有 [4 个固定资料行为验收场景](evals/README.md)，用于检查新旧政策冲突、证据不足、充电站方向和时间重算。它们使用虚构资料，需要检查实际回答，独立于上述 11 项脚本测试；不证明实时检索质量或真实出行效果。
 
 ## 研究边界
 

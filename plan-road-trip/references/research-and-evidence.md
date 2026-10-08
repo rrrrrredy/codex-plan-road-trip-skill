@@ -51,8 +51,16 @@ Use these labels consistently:
 - `recent-first-hand`: dated traveler experience;
 - `existence-only`: proves a place exists, not its policy;
 - `conflict`: sources disagree;
-- `pre-departure-check`: volatile and unresolved;
+- `pre-departure-check`: requires a scheduled pre-departure recheck; not a verification result;
 - `reject`: conflicts with hard constraints.
+
+## Act on evidence gaps
+
+Distinguish a currently verified condition that needs a later recheck from a prerequisite that has not yet been established. Record which applies in the existing evidence entry; a `pre-departure-check` label alone never satisfies a hard constraint.
+
+If missing, stale, or conflicting evidence affects whether the selected route or booking is viable, check the specific gap with an applicable current source. If it remains unresolved, use a verified alternative or make the option explicitly conditional, with a verification deadline before the commitment or departure decision and a complete fallback. Do not describe an unverified prerequisite as confirmed, or claim a call or check that was not performed.
+
+Keep verified options usable with their scheduled rechecks; future uncertainty alone is not a reason to reject all options. Stop broadening the search once the decision-relevant gap is resolved.
 
 ## Volatility schedule
 

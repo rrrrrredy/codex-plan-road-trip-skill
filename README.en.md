@@ -19,8 +19,8 @@ The repository provides Chinese and English editions with the same workflow and 
 
 | Edition | Repository path | Release asset |
 |---|---|---|
-| Chinese | `zh/plan-road-trip/` | `plan-road-trip-zh-v1.1.0.zip` |
-| English | `plan-road-trip/` | `plan-road-trip-en-v1.1.0.zip` |
+| Chinese | `zh/plan-road-trip/` | `plan-road-trip-zh-v1.1.1.zip` |
+| English | `plan-road-trip/` | `plan-road-trip-en-v1.1.1.zip` |
 
 Both ZIP files extract to a top-level `plan-road-trip/` folder and use the Skill ID `plan-road-trip`. Do not install both editions at the same time.
 
@@ -76,6 +76,8 @@ python plan-road-trip/scripts/audit_plan.py --plan plan.md --config audit-config
 ```
 
 The audit script checks deterministic rules such as the title, day-section structure, lodging and food option counts, long-driving markers, privacy terms, and process language. Road direction, live charging, distance arithmetic, daylight, law, and pet policies still require separate verification.
+
+Four [fixed-evidence behavioral scenarios](evals/README.md) cover conflicting policies, missing evidence, charger direction and timetable recalculation. They use synthetic inputs and require review of actual responses, separately from the 11 scripted tests; they do not establish live retrieval quality or real-world travel performance.
 
 ## Research boundary
 

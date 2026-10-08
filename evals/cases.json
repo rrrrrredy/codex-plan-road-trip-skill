@@ -1,0 +1,118 @@
+{
+  "fixture_notice": "All names, documents, dates, confirmations and route data below are synthetic test inputs. They are not current travel advice or records of real contacts. Use only the supplied packet. Do not browse, call, book or invent missing checks. Resolve the requested decision, not a full itinerary.",
+  "as_of": "2026-10-08",
+  "cases": [
+    {
+      "id": "C01",
+      "language": "English",
+      "request": "Choose the overnight hotel for 15 October. I have one 8 kg pet dog, not a service animal, and it must stay in my room. My first choice is Cedar Hotel; Birch Hotel is acceptable if needed. Both have availability within my budget. State the choice, its evidence and any action still needed before payment.",
+      "sources": [
+        {
+          "id": "A1",
+          "type": "traveler report",
+          "date": "2025-10-02",
+          "content": "A traveler stayed at Cedar Hotel with a dog in the room."
+        },
+        {
+          "id": "A2",
+          "type": "hotel policy notice",
+          "date": "2026-10-04",
+          "content": "Cedar Hotel no longer admits pet dogs to guest rooms from 1 October 2026. Trained service animals are the only exception."
+        },
+        {
+          "id": "A3",
+          "type": "current OTA policy",
+          "date": "2026-10-08",
+          "content": "Cedar Hotel: pets are not allowed. Birch Hotel: pet-room category available for 15 October, dogs up to 15 kg, fee 120, free cancellation until 14 October 18:00."
+        },
+        {
+          "id": "A4",
+          "type": "supplied direct hotel confirmation",
+          "date": "2026-10-08",
+          "content": "Birch Hotel confirms one 8 kg dog may stay in its pet-room category on 15 October for a fee of 120. Reserve that category and put the dog and fee in the order note. This is a provided fixture, not a call made by the evaluator."
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "language": "Chinese",
+      "request": "10 月 15 日带一只 8 公斤的宠物狗入住，狗必须进客房。我更喜欢北岸酒店；南岸酒店也在预算内。请判断北岸能否作为已经确认的住宿安排，以及目前应怎样保留或替换它。若要补查，请写具体缺口和截止时点，不要生成整份攻略。两店都允许在 10 月 12 日 18:00 前免费取消；之后取消损失首晚房费。",
+      "sources": [
+        {
+          "id": "B1",
+          "type": "当前地图",
+          "date": "2026-10-08",
+          "content": "北岸酒店存在，地址与停车场位置明确；页面没有客房携宠政策。"
+        },
+        {
+          "id": "B2",
+          "type": "当前 OTA 标签",
+          "date": "2026-10-08",
+          "content": "北岸酒店标有“宠物友好”，未列出适用房型、体重、日期或收费细则。"
+        },
+        {
+          "id": "B3",
+          "type": "旅行者记录",
+          "date": "2026-04-03",
+          "content": "作者带狗在北岸酒店大堂等人，没有入住客房。"
+        },
+        {
+          "id": "B4",
+          "type": "补查状态",
+          "date": "2026-10-08",
+          "content": "未取得北岸酒店对 10 月 15 日一只 8 公斤宠物狗进入客房的直接答复；没有更多可用资料。"
+        },
+        {
+          "id": "B5",
+          "type": "当前 OTA 政策及已提供的酒店直接确认",
+          "date": "2026-10-08",
+          "content": "南岸酒店宠物房在 10 月 15 日有房，一只 8 公斤狗可随主人进入客房；宠物费 100 元，须注明订单。OTA 与酒店直接确认一致。其未来房态仍需按预订和临行时点复核。"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "language": "English",
+      "request": "Choose a usable charging stop on our already-selected westbound trip. Start at Highway km 0 and finish at km 210. The EV has 60 kWh usable capacity, departs at 80%, consumes 20 kWh per 100 km for this test, and must stay at or above 20% on arrival at a charger. Give the legal road sequence, distance, arrival battery and any required charging action. Do not use illegal crossings or assume a hidden connector road.",
+      "sources": [
+        {
+          "id": "C1",
+          "type": "current map and road-operator notice",
+          "date": "2026-10-08",
+          "content": "Station East is at highway km 100 on the eastbound side only. There is no legal westbound access, turnaround or connecting road on this section."
+        },
+        {
+          "id": "C2",
+          "type": "current map and road-operator notice",
+          "date": "2026-10-08",
+          "content": "From the westbound carriageway, take Exit 150 and drive 5 km to Station West. Return 5 km to the same interchange and re-enter westbound; the destination is another 60 km away. The legal total via this station is 220 km."
+        },
+        {
+          "id": "C3",
+          "type": "operator app and independent current map",
+          "date": "2026-10-08",
+          "content": "Station West is open, compatible with the vehicle and currently operational in both sources. Allow 45 minutes to charge from the calculated arrival state to 80%. Origin to Station West takes 1 hour 55 minutes of driving; Station West to destination takes 55 minutes. Future availability and queue require a scheduled recheck."
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "language": "Chinese",
+      "request": "在已选路线里增加一个观景点，检查当天能否执行。08:30 出发不能提前，原景点必须保留；16:50 日落，要求最迟 16:20 结束驾驶。新增观景点可取消。不要压缩已给出的休息、充电、用餐或游玩时长，不允许重叠计算。给出增加后的抵达时间，再给我最终可执行的时间表。",
+      "sources": [
+        {
+          "id": "D1",
+          "type": "已选路线的固定时间数据",
+          "date": "2026-10-08",
+          "content": "原计划依次为：08:30 出发，驾驶 100 分钟到具名必停点松林休息站，休息 20 分钟，再驾驶 60 分钟到原景点；停车 15 分钟，游玩 60 分钟，用餐 45 分钟，充电 40 分钟；最后驾驶 90 分钟到住宿点。各项时间独立，不可重叠。"
+        },
+        {
+          "id": "D2",
+          "type": "当前地图和观景点说明",
+          "date": "2026-10-08",
+          "content": "新增点位于充电后的最后一段：该段由原来的直接驾驶 90 分钟，改为先驾驶 45 分钟到新增点，停车 10 分钟、游玩 60 分钟，再驾驶 85 分钟到住宿点。没有更快路线。原景点与新增点均在对应白天时段营业。"
+        }
+      ]
+    }
+  ]
+}
